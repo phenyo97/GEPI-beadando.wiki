@@ -1,1 +1,1 @@
-A gépi látás tantárgy keretein belül megismerkedhettünk az alapokkal amelyek képek feldolgozásával foglalkozó szoftverek részeit képezik. Többnyire csak elméleti szinten érintettük a témát viszont megtekinthettünk pár gyakorlati esetet is.
+A gépi látás tantárgy keretein belül megismerkedhettünk az alapokkal, amelyek képek feldolgozásával foglalkozó szoftverek részeit képezik. Többnyire csak elméleti szinten érintettük a témát viszont megtekinthettünk pár gyakorlati esetet is.
